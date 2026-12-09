@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+@media (prefers-color-scheme: dark){
+.frk-bg{background:#121214!important}
+.frk-card{background:#1c1c1e!important;border-color:rgba(255,255,255,.1)!important;color:#e4e4e7!important}
+.frk-text{color:#e4e4e7!important}
+.frk-muted{color:#a1a1aa!important}
+.frk-faint{color:#8b8b94!important}
+.frk-link{color:#63C8D0!important}
+.frk-quote{background:rgba(99,200,208,.12)!important;color:#e4e4e7!important}
+.frk-rule{background:rgba(255,255,255,.1)!important}
+}
+</style>
+</head>
+<body style="margin:0;padding:0;">
+<div class="frk-bg" style="margin:0;padding:32px 16px;background:#f4f4f1;">
+  <table class="frk-card" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;margin:0 auto;border-collapse:separate;background:#fefefb;border:1px solid rgba(24,24,27,.1);border-radius:12px;font-family:Manrope,system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:#18181b;">
+    <tr>
+      <td style="padding:28px 32px 0;">
+        <a class="frk-text" href="{{site_url}}" target="_blank" style="font-size:15px;font-weight:500;letter-spacing:.02em;color:#18181b;text-decoration:none;">{{site_name}}</a>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:24px 32px 0;font-size:15px;line-height:1.8;">
+        <p class="frk-text" style="margin:0 0 4px;font-size:18px;font-weight:500;color:#18181b;">收到{{kind_label}} PR #{{pr_number}}</p>
+        <p class="frk-muted" style="margin:0;color:#52525b;">验证状态：{{verify_summary}}</p>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:20px 32px 0;">
+        <div class="frk-quote" style="padding:14px 18px;background:rgba(99,200,208,.08);border-left:3px solid #63C8D0;border-radius:0 8px 8px 0;font-size:14px;line-height:1.8;color:#18181b;">
+          <div><strong>站点名称：</strong>{{friend_name}}</div>
+          <div><strong>站点地址：</strong><a class="frk-link" href="{{friend_url}}" target="_blank" style="color:#237880;text-decoration:none;">{{friend_url}}</a></div>
+          <div><strong>站点简介：</strong>{{friend_desc}}</div>
+          <div><strong>联系邮箱：</strong>{{friend_email}}</div>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:24px 32px 28px;">
+        <a href="{{pr_url}}" target="_blank" style="display:inline-block;padding:8px 22px;background:#63C8D0;border-radius:999px;font-size:14px;font-weight:500;color:#0f3a3f;text-decoration:none;">去 GitHub 审核并合并</a>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:0 32px;"><div class="frk-rule" style="height:1px;line-height:1px;font-size:0;background:rgba(24,24,27,.1);">&nbsp;</div></td>
+    </tr>
+    <tr>
+      <td class="frk-faint" style="padding:16px 32px 24px;font-size:12px;line-height:1.7;color:#71717a;">
+        这封邮件由 <a class="frk-link" href="{{site_url}}" target="_blank" style="color:#237880;text-decoration:none;">{{site_name}}</a> 的友链网关自动发出。
+      </td>
+    </tr>
+  </table>
+</div>
+</body>
+</html>

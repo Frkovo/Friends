@@ -1,0 +1,20 @@
+{
+  "active": [
+    {
+      "name": "纸页博客",
+      "url": "https://example.org/",
+      "description": "记录读过的书和走过的路。"
+    },
+    {
+      "name": "小站笔记",
+      "url": "https://example.net/",
+      "description": "静态网站、排版与前端开发笔记。"
+    },
+    {
+      "name": "网络档案",
+      "url": "https://example.com/",
+      "description": "收藏工具、教程和有趣的个人网站。"
+    }
+  ],
+  "inactive": []
+}

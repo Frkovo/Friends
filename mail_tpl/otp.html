@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+@media (prefers-color-scheme: dark){
+.frk-bg{background:#121214!important}
+.frk-card{background:#1c1c1e!important;border-color:rgba(255,255,255,.1)!important;color:#e4e4e7!important}
+.frk-text{color:#e4e4e7!important}
+.frk-muted{color:#a1a1aa!important}
+.frk-faint{color:#8b8b94!important}
+.frk-link{color:#63C8D0!important}
+.frk-code-box{background:rgba(99,200,208,.12)!important;border-color:rgba(99,200,208,.35)!important;color:#63C8D0!important}
+.frk-rule{background:rgba(255,255,255,.1)!important}
+}
+</style>
+</head>
+<body style="margin:0;padding:0;">
+<div class="frk-bg" style="margin:0;padding:32px 16px;background:#f4f4f1;">
+  <table class="frk-card" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;margin:0 auto;border-collapse:separate;background:#fefefb;border:1px solid rgba(24,24,27,.1);border-radius:12px;font-family:Manrope,system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:#18181b;">
+    <tr>
+      <td style="padding:28px 32px 0;">
+        <a class="frk-text" href="{{site_url}}" target="_blank" style="font-size:15px;font-weight:500;letter-spacing:.02em;color:#18181b;text-decoration:none;">{{site_name}}</a>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:24px 32px 0;font-size:15px;line-height:1.8;">
+        <p class="frk-text" style="margin:0 0 6px;font-size:18px;font-weight:500;color:#18181b;">{{title}}邮箱验证码</p>
+        <p class="frk-muted" style="margin:0;color:#52525b;">你正在向 <strong class="frk-text" style="font-weight:500;color:#18181b;">{{site_name}}</strong> {{action}}，请使用下方验证码完成校验（{{ttl_minutes}} 分钟内有效）：</p>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:22px 32px 26px;">
+        <div class="frk-code-box" style="display:inline-block;padding:12px 24px;background:rgba(99,200,208,.08);border:1px solid rgba(99,200,208,.3);border-radius:10px;font-family:'JetBrains Mono',Consolas,monospace;font-size:26px;font-weight:600;letter-spacing:.28em;color:#237880;">
+          {{code}}
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:0 32px;"><div class="frk-rule" style="height:1px;line-height:1px;font-size:0;background:rgba(24,24,27,.1);">&nbsp;</div></td>
+    </tr>
+    <tr>
+      <td class="frk-faint" style="padding:16px 32px 24px;font-size:12px;line-height:1.7;color:#71717a;">
+        如果这不是你的操作，请直接忽略这封邮件。本邮件由 <a class="frk-link" href="{{site_url}}" target="_blank" style="color:#237880;text-decoration:none;">{{site_name}}</a> 友链网关自动发出，请勿回复。
+      </td>
+    </tr>
+  </table>
+</div>
+</body>
+</html>

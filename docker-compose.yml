@@ -1,0 +1,14 @@
+services:
+  friends-gateway:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:23377:23377"
+    env_file:
+      - .env
+    environment:
+      - DATA_DIR=/data
+      - MAIL_TPL_DIR=/mail_tpl
+    volumes:
+      - ./data:/data
+      - ./mail_tpl:/mail_tpl:ro
