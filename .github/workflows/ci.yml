@@ -19,4 +19,6 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: node --check embed/friend-links.js
+      - run: npm run build:embed
+      - run: npm pack ./dist/npm --dry-run
       - run: docker build --tag friends-gateway:ci .

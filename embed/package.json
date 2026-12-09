@@ -1,0 +1,29 @@
+{
+  "name": "@frkovo/friends",
+  "version": "1.0.0",
+  "description": "An embeddable, themeable friend-links directory and application form for static websites.",
+  "type": "module",
+  "exports": {
+    ".": "./friend-links.js",
+    "./friend-links.css": "./friend-links.css"
+  },
+  "files": [
+    "friend-links.js",
+    "friend-links-element.js",
+    "friend-links.css",
+    "ADDITIONAL_TERMS.md"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Frkovo/Friends.git",
+    "directory": "embed"
+  },
+  "homepage": "https://github.com/Frkovo/Friends",
+  "bugs": "https://github.com/Frkovo/Friends/issues",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["friends", "blogroll", "web-component", "custom-element", "static-site"]
+}

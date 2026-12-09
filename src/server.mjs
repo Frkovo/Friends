@@ -23,6 +23,7 @@ const MAX_JSON_BODY = 64 * 1024;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const embedAssets = new Map(await Promise.all([
   ['friend-links.js', 'text/javascript'],
+  ['friend-links-element.js', 'text/javascript'],
   ['friend-links.css', 'text/css'],
 ].map(async ([name, type]) => [
   `/embed/${name}`, { type, body: await readFile(new URL(`../embed/${name}`, import.meta.url)) },

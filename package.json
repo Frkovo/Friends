@@ -9,7 +9,8 @@
   },
   "scripts": {
     "start": "node src/server.mjs",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "build:embed": "node scripts/build-embed.mjs"
   },
   "dependencies": {
     "nodemailer": "^10.6.0",

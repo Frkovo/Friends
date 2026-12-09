@@ -842,7 +842,11 @@ test('HTTP Gateway integration: health, status, CORS, OTP and apply -> PR', asyn
       const subpathHealth = await fetch(`${base}/track/health`).then((r) => r.json());
       assert.equal(subpathHealth.ok, true);
 
-      const assets = [['friend-links.js', 'text/javascript'], ['friend-links.css', 'text/css']];
+      const assets = [
+        ['friend-links.js', 'text/javascript'],
+        ['friend-links-element.js', 'text/javascript'],
+        ['friend-links.css', 'text/css'],
+      ];
       for (const [file, type] of assets) {
         const asset = await fetch(`${base}/track/embed/${file}`, { headers: { Origin: 'https://other.example' } });
         assert.equal(asset.status, 200);

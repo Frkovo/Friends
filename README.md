@@ -15,7 +15,9 @@
 </friend-links>
 ```
 
-脚本会从同一目录加载 `friend-links.css`。也可以把两个文件复制到自己的静态资源目录。组件适用于纯 HTML、Astro、Hugo、Hexo 等能插入 HTML 和 ES 模块的网站。
+脚本会从同一目录加载 `friend-links-element.js` 和 `friend-links.css`。也可以把这三个文件复制到自己的静态资源目录。组件适用于纯 HTML、Astro、Hugo、Hexo 等能插入 HTML 和 ES 模块的网站。
+
+使用 npm 的项目可以安装 `@frkovo/friends`，在客户端入口写 `import '@frkovo/friends'`，再使用同一个 `<friend-links>` 元素。npm 入口自带组件样式。[npm 接入示例](embed/README.md)
 
 | 属性 | 用途 |
 | --- | --- |
@@ -82,6 +84,8 @@ friend-links::part(submit-button) {
 ## 本地验证
 
 网关需要 Node.js 22.12 或以上。运行 `npm ci` 后执行 `npm test`。可以把本目录交给本地静态文件服务器，从 `example/` 打开接入示例。用示例提交表单时，将静态服务器的来源加入网关 `TRUSTED_DOMAINS`。
+
+运行 `npm run build:embed` 生成 npm 包目录 `dist/npm/`，用 `npm pack ./dist/npm --dry-run` 检查将发布的文件。
 
 ## 来源与许可
 
